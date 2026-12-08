@@ -50,7 +50,3 @@ A port to another RV32I board requires its own pin constraints and clock definit
 Use `LASTLIGHT-OS-Whole-Maps-SD.img` as a whole-disk image on a card with at least **14,883,628,032 addressable bytes**. The image is a separate download. Check it against [the SD image checksum](verification/LASTLIGHT-OS-Whole-Maps-SD.img.sha256). Whole-disk imaging replaces the card contents.
 
 The image has a FAT32 file volume, an indexed archive and note-journal partition, a FAT32 Originals volume, and a partition for high-resolution imagery and word-search data. Preserve the raw partitions if a desktop offers to format them. Originals includes publisher files and a `MAPS.TAR` with complete world maps and separate USGS scans.
-
-## Verification status
-
-The complete bitstream passed synthesis, post-route timing, and initialized-memory checks for the intended FPGA. Simulation exercised boot, video and UART, USB keyboard input, FAT32, the note and reference interfaces, and map rendering with the full card image. These results support a first SRAM test on a populated board. Electrical bring-up, actual display lock, and physical keyboard and SD compatibility are pending.
