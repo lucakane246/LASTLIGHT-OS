@@ -1,0 +1,5 @@
+Verified 14,883,628,032 bytes, 3,284,682 texts, 123 images, 1,720 folders
+Verified 53 source payload hashes and all 3,284,805 title keys
+Verified 123 high-resolution rasters, 1,013,883 title words and 9,426,278 postings
+Ashburnham, MA-NH 2012 native detail 3214x4096. Card image is 14,883,628,032 bytes.
+Verified 12 whole-world image records at 16 shades.

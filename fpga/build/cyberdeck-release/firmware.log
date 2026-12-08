@@ -1,0 +1,31 @@
+riscv64-unknown-elf-gcc -march=rv32i -mabi=ilp32 -Oz -Wall -Wextra -Werror -ffreestanding -fno-builtin -fno-pic -msmall-data-limit=0 -flto -nostdlib -Wl,--gc-sections,-Map=build/monitor.map -Ibuild -ffunction-sections -fdata-sections -T firmware/monitor.ld firmware/start.S firmware/monitor.c -lgcc -o build/monitor.elf
+riscv64-unknown-elf-objcopy -O binary -j .text build/monitor.elf build/monitor.text.bin
+riscv64-unknown-elf-objcopy -O binary -j .data build/monitor.elf build/monitor.data.bin
+riscv64-unknown-elf-size -A build/monitor.elf
+build/monitor.elf  :
+section              size    addr
+.text               37020       0
+.data                4936   65536
+.bss                 4660   70472
+.riscv.attributes      28       0
+.comment               24       0
+.debug_info          7513       0
+.debug_abbrev        4272       0
+.debug_loclists      6790       0
+.debug_aranges        472       0
+.debug_rnglists       912       0
+.debug_line         17112       0
+.debug_str           1599       0
+.debug_line_str       893       0
+.debug_frame          584       0
+Total               86815
+
+
+program.hex: 8192 used bytes of 8192
+build/program_upper.hex: 8192 used bytes of 8192
+build/program_extra.hex: 8192 used bytes of 8192
+build/program_top.hex: 8192 used bytes of 8192
+build/program_fifth.hex: 4252 used bytes of 8192
+build/program_sixth.hex: 0 used bytes of 8192
+build/program_data.hex: 4936 used bytes of 8192
+build/program_data_upper.hex: 0 used bytes of 8192

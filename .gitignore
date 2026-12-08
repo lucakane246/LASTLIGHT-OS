@@ -1,0 +1,7 @@
+.history/
+*-backups/
+*.lck
+fp-info-cache
+*.kicad_prl
+fpga/build/rebuilt/
+fpga/build/checks/

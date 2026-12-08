@@ -1,0 +1,5 @@
+create_clock -name osc_27m -period 37.037037 [get_ports {clk_27m}]
+create_clock -name cpu_27m -period 37.037037 [get_nets {character_fifo.write_clk}]
+create_clock -name usb_60m -period 16.666667 [get_nets {keyboard.decoder.clk}]
+create_clock -name pixel_51m3 -period 19.493177 [get_nets {character_fifo.read_clk}]
+create_clock -name serializer_256m5 -period 3.898635 [get_nets {video.clocks.pixel_clk_5x}]

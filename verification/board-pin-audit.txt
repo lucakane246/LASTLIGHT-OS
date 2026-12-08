@@ -1,0 +1,13 @@
+Verified 15 constrained ports, QN88 supply pins, JTAG, mode straps, and USB polarity
+R25 47k installed, schematic cross-reference matches, new trace clearance >= 0.325 mm
+/USB_KBD_DP        7.48 mm planar segment total (F.Cu, In1.Cu)
+/USB_KBD_DM       31.21 mm planar segment total (B.Cu, F.Cu, In1.Cu)
+/HDMI_D2_P        55.63 mm planar segment total (F.Cu, In2.Cu)
+/HDMI_D2_N        52.98 mm planar segment total (F.Cu, In2.Cu)
+/HDMI_D1_P        51.59 mm planar segment total (F.Cu, In2.Cu)
+/HDMI_D1_N        48.69 mm planar segment total (F.Cu, In2.Cu)
+/HDMI_D0_P        56.93 mm planar segment total (F.Cu, In1.Cu, In2.Cu)
+/HDMI_D0_N        48.44 mm planar segment total (F.Cu, In1.Cu, In2.Cu)
+/HDMI_CLK_P       45.47 mm planar segment total (F.Cu, In2.Cu)
+/HDMI_CLK_N       43.40 mm planar segment total (F.Cu, In1.Cu, In2.Cu)
+PASS checked PCB connectivity and R25 trace clearances

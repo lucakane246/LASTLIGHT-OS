@@ -1,0 +1,2 @@
+PASS standalone build reproduced the shipped bitstream byte for byte
+b90d9f5661b421127c309229842086231c023853bb5a56d4120991ce04e5c3b0  build/rebuilt/cyberdeck.fs

@@ -1,0 +1,6 @@
+MEASURE menu redraw 0.651 ms
+PASS CPU monitor to video VRAM and ordered 115200-baud serial mirror (1471 bytes)
+- tb/monitor_video_tb.sv:223: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 307ms; walltime 14.762 s; speed 20.809 ms/s
+- Verilator: cpu 14.761 s on 1 threads; allocated 4 MB

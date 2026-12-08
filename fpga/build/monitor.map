@@ -1,0 +1,755 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+                              /tmp/ccyQCmoK.ltrans0.ltrans.o (__addsf3)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+                              /tmp/ccyQCmoK.ltrans0.ltrans.o (__divsf3)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+                              /tmp/ccyQCmoK.ltrans0.ltrans.o (__eqsf2)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+                              /tmp/ccyQCmoK.ltrans0.ltrans.o (__gesf2)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+                              /tmp/ccyQCmoK.ltrans0.ltrans.o (__lesf2)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+                              /tmp/ccyQCmoK.ltrans0.ltrans.o (__mulsf3)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+                              /tmp/ccyQCmoK.ltrans0.ltrans.o (__subsf3)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+                              /tmp/ccyQCmoK.ltrans0.ltrans.o (__fixsfsi)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+                              /tmp/ccyQCmoK.ltrans0.ltrans.o (__fixunssfsi)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+                              /tmp/ccyQCmoK.ltrans0.ltrans.o (__floatsisf)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+                              /tmp/ccyQCmoK.ltrans0.ltrans.o (__floatunsisf)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+                              /tmp/ccyQCmoK.ltrans0.ltrans.o (__mulsi3)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(div.o)
+                              /tmp/ccyQCmoK.ltrans0.ltrans.o (__divsi3)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+                              /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o) (__clzsi2)
+/usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+                              /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o) (__clz_tab)
+
+Discarded input sections
+
+ .data          0x00000000        0x0 /tmp/ccfHct22.o
+ .bss           0x00000000        0x0 /tmp/ccfHct22.o
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(div.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(div.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+ .text          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+ .text          0x00000000        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .data          0x00000000        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss           0x00000000        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+rom              0x00000000         0x0000c000         xr
+ram              0x00010000         0x00004000         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/ccfHct22.o
+LOAD /tmp/cchpQ2kD.o
+LOAD /tmp/ccyQCmoK.ltrans0.ltrans.o
+LOAD /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a
+
+.text           0x00000000     0x909c
+ *(.text.start)
+ .text.start    0x00000000       0x30 /tmp/ccfHct22.o
+                0x00000000                _start
+ *(.text .text.*)
+ .text          0x00000030       0x80 /tmp/ccfHct22.o
+                0x00000030                save_home_context
+                0x00000070                return_home
+ .text          0x000000b0      0x444 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+                0x000000b0                __addsf3
+ .text          0x000004f4      0x36c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+                0x000004f4                __divsf3
+ .text          0x00000860       0x68 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+                0x00000860                __nesf2
+                0x00000860                __eqsf2
+ .text          0x000008c8       0xa0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+                0x000008c8                __gtsf2
+                0x000008c8                __gesf2
+ .text          0x00000968       0xa0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+                0x00000968                __lesf2
+                0x00000968                __ltsf2
+ .text          0x00000a08      0x340 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+                0x00000a08                __mulsf3
+ .text          0x00000d48      0x454 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+                0x00000d48                __subsf3
+ .text          0x0000119c       0x70 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+                0x0000119c                __fixsfsi
+ .text          0x0000120c       0x68 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+                0x0000120c                __fixunssfsi
+ .text          0x00001274      0x110 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+                0x00001274                __floatsisf
+ .text          0x00001384       0xe4 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+                0x00001384                __floatunsisf
+ .text          0x00001468       0x24 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+                0x00001468                __mulsi3
+ .text          0x0000148c       0xb4 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(div.o)
+                0x0000148c                __divsi3
+                0x00001494                __hidden___udivsi3
+                0x00001494                __udivsi3
+                0x000014dc                __umodsi3
+                0x00001510                __modsi3
+ .text          0x00001540       0x4c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+                0x00001540                __clzsi2
+ .text.put      0x0000158c       0x1c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.say      0x000015a8       0x34 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.screen_start
+                0x000015dc       0x34 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.screen   0x00001610       0x2c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.lower    0x0000163c       0x1c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.spi_finish
+                0x00001658       0x24 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.crc16_byte
+                0x0000167c       0x34 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.le32     0x000016b0       0x2c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.valid_cluster
+                0x000016dc       0x24 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.parse_bpb
+                0x00001700      0x234 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.integer  0x00001934       0x9c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.number   0x000019d0       0x98 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.page_keys
+                0x00001a68       0x5c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.set_query
+                0x00001ac4      0x100 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.directory_screen
+                0x00001bc4      0x228 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.card_label
+                0x00001dec       0x40 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.card_prefix
+                0x00001e2c       0x58 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.le_store
+                0x00001e84       0x1c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.note_line_end
+                0x00001ea0       0x30 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.note_next_line
+                0x00001ed0       0x44 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.space    0x00001f14       0x20 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.named    0x00001f34       0x30 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.root_value
+                0x00001f64       0xa0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.sine     0x00002004      0x148 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.ln_value
+                0x0000214c      0x164 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.exponential
+                0x000022b0      0x13c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.atan_value
+                0x000023ec      0x1b0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.factorial_value
+                0x0000259c       0xb4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.expr_sum
+                0x00002650       0xa4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.expr_unary
+                0x000026f4      0x858 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.expr_product
+                0x00002f4c      0x18c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.expression_number
+                0x000030d8      0x10c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.word     0x000031e4       0xc4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.file_name
+                0x000032a8       0x5c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.same_filename
+                0x00003304       0x5c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.discard_boot_input
+                0x00003360       0x2c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.sunrise_span
+                0x0000338c       0x80 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.directory_tile_line
+                0x0000340c       0x6c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.evaluate.constprop.0
+                0x00003478       0xb0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.spi.isra.0
+                0x00003528        0xc /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.deselect
+                0x00003534       0x14 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.command  0x00003548      0x120 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.read_block
+                0x00003668      0x14c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.read_sector
+                0x000037b4       0x60 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.card_table
+                0x00003814       0xa8 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.card_document
+                0x000038bc      0x170 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.card_folder
+                0x00003a2c      0x118 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.card_doc_byte
+                0x00003b44       0x54 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.card_doc_char
+                0x00003b98      0x14c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.card_text_page
+                0x00003ce4      0x170 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.card_shade
+                0x00003e54       0xe8 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.card_bitmap
+                0x00003f3c      0x174 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.note_version
+                0x000040b0      0x104 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.note_new_slot
+                0x000041b4       0x94 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.note_open
+                0x00004248      0x228 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.stream_sector
+                0x00004470      0x16c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.document_page
+                0x000045dc      0x1ac /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.try_mount_card
+                0x00004788      0x550 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.mount_card
+                0x00004cd8       0x54 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.sd_write_block.constprop.0
+                0x00004d2c      0x164 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.key      0x00004e90       0x58 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.edit_line
+                0x00004ee8      0x114 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.field_note
+                0x00004ffc       0xfc /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.back     0x000050f8       0x50 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.file_read_failed
+                0x00005148       0x38 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.file_page
+                0x00005180      0x3ec /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.card_error
+                0x0000556c       0x30 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.card_library
+                0x0000559c     0x1288 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.memcpy   0x00006824       0x24 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                0x00006824                memcpy
+ .text.memset   0x00006848       0x1c /tmp/ccyQCmoK.ltrans0.ltrans.o
+                0x00006848                memset
+ .text.next_entry
+                0x00006864      0x33c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.list_page
+                0x00006ba0      0x234 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.shell_files
+                0x00006dd4      0x188 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.status   0x00006f5c      0x30c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.note_editor
+                0x00007268      0x6d4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.card_notes
+                0x0000793c      0x14c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.directory
+                0x00007a88      0x5f0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.shell    0x00008078      0x65c /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .text.monitor  0x000086d4      0x9c8 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                0x000086d4                monitor
+
+.data           0x00010000     0x1348
+ *(.rodata .rodata.* .srodata.*)
+ .rodata        0x00010000       0x3c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+ .rodata        0x0001003c      0x100 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+                0x0001003c                __clz_tab
+ .rodata.screen_start.str1.4
+                0x0001013c      0xcd6 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x12 (size before relaxing)
+ .rodata.page_keys.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x31 (size before relaxing)
+ .rodata.directory_screen.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0xeb (size before relaxing)
+ .rodata.expr_unary.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x5d (size before relaxing)
+ .rodata.mount_card.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x61 (size before relaxing)
+ .rodata.edit_line.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                  0xe (size before relaxing)
+ .rodata.field_note.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x88 (size before relaxing)
+ .rodata.back.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x13 (size before relaxing)
+ .rodata.file_read_failed.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x15 (size before relaxing)
+ .rodata.file_page.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x60 (size before relaxing)
+ .rodata.card_error.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x32 (size before relaxing)
+ .rodata.card_library.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                0x247 (size before relaxing)
+ .rodata.shell_files.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x17 (size before relaxing)
+ .rodata.status.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                0x21e (size before relaxing)
+ .rodata.note_editor.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                0x146 (size before relaxing)
+ .rodata.card_notes.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x46 (size before relaxing)
+ .rodata.directory.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0xc5 (size before relaxing)
+ .rodata.shell.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                0x1e9 (size before relaxing)
+ .rodata.monitor.str1.4
+                0x00010e12        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x63 (size before relaxing)
+ *fill*         0x00010e12        0x2 
+ .rodata.sunrise_title
+                0x00010e14      0x193 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ *fill*         0x00010fa7        0x1 
+ .rodata.title_shades.1
+                0x00010fa8        0x6 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ *fill*         0x00010fae        0x2 
+ .rodata.reflection_fragments.2
+                0x00010fb0       0x28 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .rodata.sun_shades.3
+                0x00010fd8        0x4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .rodata.str1.4
+                0x00010fdc        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x8a (size before relaxing)
+ .rodata.board_descriptions
+                0x00010fdc       0x10 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .rodata.modules
+                0x00010fec       0x10 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .rodata.units  0x00010ffc      0x1d4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .rodata.image_gray
+                0x000111d0       0x80 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .rodata.offsets.0
+                0x00011250        0xd /tmp/ccyQCmoK.ltrans0.ltrans.o
+ *fill*         0x0001125d        0x3 
+ .rodata.remount_hint
+                0x00011260       0x29 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ *fill*         0x00011289        0x3 
+ .rodata.screen_rule
+                0x0001128c       0x42 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ *fill*         0x000112ce        0x2 
+ .rodata.cst4   0x000112d0       0x78 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ *(.data .data.* .sdata .sdata.*)
+
+.rela.dyn       0x00011348        0x0
+ .rela.text.start
+                0x00011348        0x0 /tmp/ccfHct22.o
+
+.bss            0x00011348     0x1234
+                0x00011348                        . = ALIGN (0x4)
+                0x00011348                        __bss_start = .
+ *(.bss .bss.* .sbss .sbss.* COMMON)
+ .bss.answer    0x00011348        0x4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.archive_limit
+                0x0001134c        0x4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.archive_base
+                0x00011350        0x4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.note_block
+                0x00011354      0x200 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.note_data
+                0x00011554      0x800 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.detail_limit
+                0x00011d54        0x4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.detail_base
+                0x00011d58        0x4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.postings_end
+                0x00011d5c        0x4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.postings_base
+                0x00011d60        0x4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.note      0x00011d64       0x41 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ *fill*         0x00011da5        0x3 
+ .bss.card      0x00011da8       0x30 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.menu      0x00011dd8      0x2f4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.pending_name
+                0x000120cc       0x3d /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.query_exact
+                0x00012109        0x1 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.query_length
+                0x0001210a        0x1 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ *fill*         0x0001210b        0x1 
+ .bss.query     0x0001210c       0x11 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ *fill*         0x0001211d        0x3 
+ .bss.fat_sector
+                0x00012120      0x200 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.cached_fat_lba
+                0x00012320        0x4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.fat_cached
+                0x00012324        0x1 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ *fill*         0x00012325        0x3 
+ .bss.volume    0x00012328       0x14 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.sector    0x0001233c      0x200 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.cached_lba
+                0x0001253c        0x4 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.cached    0x00012540        0x1 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ .bss.mounted   0x00012541        0x1 /tmp/ccyQCmoK.ltrans0.ltrans.o
+ *fill*         0x00012542        0x2 
+ .bss.home_context
+                0x00012544       0x38 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                0x0001257c                        . = ALIGN (0x4)
+                0x0001257c                        __bss_end = .
+                0x00014000                        __stack_top = (ORIGIN (ram) + LENGTH (ram))
+                0x00000001                        ASSERT ((__bss_end <= (__stack_top - 0x400)), Reserve at least 1 KiB for stack)
+OUTPUT(build/monitor.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x1c
+ .riscv.attributes
+                0x00000000       0x1a /tmp/ccfHct22.o
+ .riscv.attributes
+                0x0000001a       0x1c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+ .riscv.attributes
+                0x00000036       0x1c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+ .riscv.attributes
+                0x00000052       0x1c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+ .riscv.attributes
+                0x0000006e       0x1c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+ .riscv.attributes
+                0x0000008a       0x1c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+ .riscv.attributes
+                0x000000a6       0x1c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+ .riscv.attributes
+                0x000000c2       0x1c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+ .riscv.attributes
+                0x000000de       0x1c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+ .riscv.attributes
+                0x000000fa       0x1c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+ .riscv.attributes
+                0x00000116       0x1c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+ .riscv.attributes
+                0x00000132       0x1c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+ .riscv.attributes
+                0x0000014e       0x1a /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+ .riscv.attributes
+                0x00000168       0x1a /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(div.o)
+ .riscv.attributes
+                0x00000182       0x1c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+ .riscv.attributes
+                0x0000019e       0x1c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+ .riscv.attributes
+                0x000001ba       0x1c /tmp/ccyQCmoK.ltrans0.ltrans.o
+
+.comment        0x00000000       0x18
+ .comment       0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+                                 0x19 (size before relaxing)
+ .comment       0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+                                 0x19 (size before relaxing)
+ .comment       0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+                                 0x19 (size before relaxing)
+ .comment       0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+                                 0x19 (size before relaxing)
+ .comment       0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+                                 0x19 (size before relaxing)
+ .comment       0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+                                 0x19 (size before relaxing)
+ .comment       0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+                                 0x19 (size before relaxing)
+ .comment       0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+                                 0x19 (size before relaxing)
+ .comment       0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+                                 0x19 (size before relaxing)
+ .comment       0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+                                 0x19 (size before relaxing)
+ .comment       0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+                                 0x19 (size before relaxing)
+ .comment       0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+                                 0x19 (size before relaxing)
+ .comment       0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+                                 0x19 (size before relaxing)
+ .comment       0x00000000       0x18 /tmp/ccyQCmoK.ltrans0.ltrans.o
+                                 0x19 (size before relaxing)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+ .note.GNU-stack
+                0x00000000        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccyQCmoK.ltrans0.ltrans.o
+
+.debug_info     0x00000000     0x1d59
+ .debug_info    0x00000000      0x2e4 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+ .debug_info    0x000002e4      0x3a9 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+ .debug_info    0x0000068d      0x1fb /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+ .debug_info    0x00000888      0x1fe /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+ .debug_info    0x00000a86      0x1fe /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+ .debug_info    0x00000c84      0x3d0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+ .debug_info    0x00001054      0x2e4 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+ .debug_info    0x00001338      0x1b1 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+ .debug_info    0x000014e9      0x19b /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+ .debug_info    0x00001684      0x213 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+ .debug_info    0x00001897      0x20a /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+ .debug_info    0x00001aa1       0x31 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+ .debug_info    0x00001ad2       0x5f /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(div.o)
+ .debug_info    0x00001b31      0x149 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+ .debug_info    0x00001c7a       0xdf /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+
+.debug_abbrev   0x00000000     0x10b0
+ .debug_abbrev  0x00000000      0x174 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+ .debug_abbrev  0x00000174      0x141 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+ .debug_abbrev  0x000002b5      0x12d /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+ .debug_abbrev  0x000003e2      0x162 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+ .debug_abbrev  0x00000544      0x162 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+ .debug_abbrev  0x000006a6      0x16f /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+ .debug_abbrev  0x00000815      0x174 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+ .debug_abbrev  0x00000989      0x15d /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+ .debug_abbrev  0x00000ae6      0x14d /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+ .debug_abbrev  0x00000c33      0x16d /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+ .debug_abbrev  0x00000da0      0x186 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+ .debug_abbrev  0x00000f26       0x28 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+ .debug_abbrev  0x00000f4e       0x28 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(div.o)
+ .debug_abbrev  0x00000f76       0xca /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+ .debug_abbrev  0x00001040       0x70 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+
+.debug_loclists
+                0x00000000     0x1a86
+ .debug_loclists
+                0x00000000      0x67c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+ .debug_loclists
+                0x0000067c      0x4a6 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+ .debug_loclists
+                0x00000b22       0x2c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+ .debug_loclists
+                0x00000b4e       0xa5 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+ .debug_loclists
+                0x00000bf3       0xa5 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+ .debug_loclists
+                0x00000c98      0x35f /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+ .debug_loclists
+                0x00000ff7      0x655 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+ .debug_loclists
+                0x0000164c       0x89 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+ .debug_loclists
+                0x000016d5       0x89 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+ .debug_loclists
+                0x0000175e      0x191 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+ .debug_loclists
+                0x000018ef      0x153 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+ .debug_loclists
+                0x00001a42       0x44 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+
+.debug_aranges  0x00000000      0x1d8
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+ .debug_aranges
+                0x00000020       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+ .debug_aranges
+                0x00000040       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+ .debug_aranges
+                0x00000060       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+ .debug_aranges
+                0x00000080       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+ .debug_aranges
+                0x000000a0       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+ .debug_aranges
+                0x000000c0       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+ .debug_aranges
+                0x000000e0       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+ .debug_aranges
+                0x00000100       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+ .debug_aranges
+                0x00000120       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+ .debug_aranges
+                0x00000140       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+ .debug_aranges
+                0x00000160       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+ .debug_aranges
+                0x00000180       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(div.o)
+ .debug_aranges
+                0x000001a0       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+ .debug_aranges
+                0x000001c0       0x18 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+
+.debug_rnglists
+                0x00000000      0x390
+ .debug_rnglists
+                0x00000000       0xc9 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+ .debug_rnglists
+                0x000000c9       0x6e /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+ .debug_rnglists
+                0x00000137       0x1d /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+ .debug_rnglists
+                0x00000154       0x1b /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+ .debug_rnglists
+                0x0000016f       0x1b /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+ .debug_rnglists
+                0x0000018a       0x79 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+ .debug_rnglists
+                0x00000203       0xd0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+ .debug_rnglists
+                0x000002d3       0x13 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+ .debug_rnglists
+                0x000002e6       0x13 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+ .debug_rnglists
+                0x000002f9       0x49 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+ .debug_rnglists
+                0x00000342       0x38 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+ .debug_rnglists
+                0x0000037a       0x16 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+
+.debug_line     0x00000000     0x42d8
+ .debug_line    0x00000000      0xdb5 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+ .debug_line    0x00000db5      0x8e8 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+ .debug_line    0x0000169d      0x22f /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+ .debug_line    0x000018cc      0x2cb /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+ .debug_line    0x00001b97      0x2cb /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+ .debug_line    0x00001e62      0x903 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+ .debug_line    0x00002765      0xdfe /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+ .debug_line    0x00003563      0x211 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+ .debug_line    0x00003774      0x1b7 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+ .debug_line    0x0000392b      0x37a /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+ .debug_line    0x00003ca5      0x34c /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+ .debug_line    0x00003ff1       0x7a /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+ .debug_line    0x0000406b      0x153 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(div.o)
+ .debug_line    0x000041be       0xdb /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+ .debug_line    0x00004299       0x3f /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+
+.debug_str      0x00000000      0x63f
+ .debug_str     0x00000000      0x63f /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+                                0x25b (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+                                0x2e2 (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+                                0x18e (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+                                0x1b2 (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+                                0x1b2 (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+                                0x28c (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+                                0x25b (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+                                0x193 (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+                                0x18f (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+                                0x223 (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+                                0x21e (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+                                 0xbc (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(div.o)
+                                 0xe9 (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+                                0x1ad (size before relaxing)
+ .debug_str     0x0000063f        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+                                0x190 (size before relaxing)
+
+.debug_line_str
+                0x00000000      0x37d
+ .debug_line_str
+                0x00000000      0x37d /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+                                0x152 (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+                                0x152 (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+                                0x15f (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+                                0x15f (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+                                0x15f (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+                                0x15c (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+                                0x152 (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+                                0x15f (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+                                0x168 (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+                                0x165 (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+                                0x16b (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(muldi3.o)
+                                 0xa5 (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(div.o)
+                                 0xa2 (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)
+                                0x146 (size before relaxing)
+ .debug_line_str
+                0x0000037d        0x0 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clz.o)
+                                0x146 (size before relaxing)
+
+.debug_frame    0x00000000      0x248
+ .debug_frame   0x00000000       0x40 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(addsf3.o)
+ .debug_frame   0x00000040       0x54 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(divsf3.o)
+ .debug_frame   0x00000094       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(eqsf2.o)
+ .debug_frame   0x000000b4       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(gesf2.o)
+ .debug_frame   0x000000d4       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(lesf2.o)
+ .debug_frame   0x000000f4       0x48 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(mulsf3.o)
+ .debug_frame   0x0000013c       0x40 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(subsf3.o)
+ .debug_frame   0x0000017c       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixsfsi.o)
+ .debug_frame   0x0000019c       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(fixunssfsi.o)
+ .debug_frame   0x000001bc       0x38 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatsisf.o)
+ .debug_frame   0x000001f4       0x34 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(floatunsisf.o)
+ .debug_frame   0x00000228       0x20 /usr/lib/gcc/riscv64-unknown-elf/14.2.0/rv32i/ilp32/libgcc.a(_clzsi2.o)

@@ -1,0 +1,4 @@
+LIBRARY	Offline reference documents	Browse and search the reference library
+FILES	Browse local files	Browse FAT32 directories
+NOTES	Keep a field note	Write and save field notes
+SYSTEM	System and storage status	Board and SD status

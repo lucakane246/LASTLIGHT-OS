@@ -1,0 +1,2 @@
+PASS binary image transfer and in-place animation, 16-level raster, scaling and return to text
+tb/image_framebuffer_tb.sv:97: $finish called at 737620000 (1ps)

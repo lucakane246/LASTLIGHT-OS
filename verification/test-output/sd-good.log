@@ -1,0 +1,293 @@
+  LASTLIGHT OS / DIRECTORY
+  ------------------------------------------------------------
+
+
+    
+    LIBRARY
+    Browse and search the reference library
+    
+    
+
+    
+    FILES
+    Browse FAT32 directories
+    
+    
+
+    
+    NOTES
+    Write and save field notes
+    
+    
+
+    
+    SYSTEM
+    Board and SD status
+    
+    
+
+  Up/Down SELECT    Enter OPEN    F2 CONSOLE
+  LASTLIGHT OS / CONSOLE
+  ------------------------------------------------------------
+
+help lists commands. Esc returns to the Directory.
+ll:/> mount
+
+SDHC READY
+FAT32 library mounted
+ll:/> library
+  LASTLIGHT OS / OFFLINE LIBRARY
+  ------------------------------------------------------------
+
+>1  README.TXT
+ 2  EMPTY.TXT
+ 3  BAD.TXT
+ 4  LOOP.TXT
+ 5  FILE0.TXT
+ 6  FILE1.TXT
+ 7  FILE2.TXT
+ 8  FILE3.TXT
+ 9  FILE4.TXT
+Up/Down select | Enter/1-9 read
+N/Right next | / search | Esc exit
+  LASTLIGHT OS / OFFLINE LIBRARY
+  ------------------------------------------------------------
+
+>1  PAGE.TXT
+Up/Down select | Enter/1-9 read
+P/Left prev | R first | / search | Esc exit
+  LASTLIGHT OS / OFFLINE LIBRARY
+  ------------------------------------------------------------
+
+>1  README.TXT
+ 2  EMPTY.TXT
+ 3  BAD.TXT
+ 4  LOOP.TXT
+ 5  FILE0.TXT
+ 6  FILE1.TXT
+ 7  FILE2.TXT
+ 8  FILE3.TXT
+ 9  FILE4.TXT
+Up/Down select | Enter/1-9 read
+N/Right next | / search | Esc exit
+  LASTLIGHT OS / OFFLINE LIBRARY
+  ------------------------------------------------------------
+
+>1  PAGE.TXT
+Up/Down select | Enter/1-9 read
+P/Left prev | R first | / search | Esc exit
+  LASTLIGHT OS / PAGE.TXT    Page 1
+  ------------------------------------------------------------
+
+The reader fits seventy-six characters on this line all the way to the edge.
+Line 02
+Line 03
+Line 04
+Line 05
+Line 06
+Line 07
+Line 08
+Line 09
+Line 10
+Line 11
+Line 12
+Line 13
+Line 14
+Line 15
+Line 16
+Line 17
+Line 18
+Line 19
+Line 20
+
+[End of file]
+Esc/Enter results
+  LASTLIGHT OS / OFFLINE LIBRARY
+  ------------------------------------------------------------
+
+>1  PAGE.TXT
+Up/Down select | Enter/1-9 read
+P/Left prev | R first | / search | Esc exit
+  LASTLIGHT OS / OFFLINE LIBRARY
+  ------------------------------------------------------------
+
+>1  README.TXT
+ 2  EMPTY.TXT
+ 3  BAD.TXT
+ 4  LOOP.TXT
+ 5  FILE0.TXT
+ 6  FILE1.TXT
+ 7  FILE2.TXT
+ 8  FILE3.TXT
+ 9  FILE4.TXT
+Up/Down select | Enter/1-9 read
+N/Right next | / search | Esc exit
+  LASTLIGHT OS / EMPTY.TXT    Page 1
+  ------------------------------------------------------------
+
+[Empty file]
+
+Esc / Enter back
+  LASTLIGHT OS / OFFLINE LIBRARY
+  ------------------------------------------------------------
+
+ 1  README.TXT
+>2  EMPTY.TXT
+ 3  BAD.TXT
+ 4  LOOP.TXT
+ 5  FILE0.TXT
+ 6  FILE1.TXT
+ 7  FILE2.TXT
+ 8  FILE3.TXT
+ 9  FILE4.TXT
+Up/Down select | Enter/1-9 read
+N/Right next | / search | Esc exit
+  LASTLIGHT OS / BAD.TXT    Page 1
+  ------------------------------------------------------------
+
+
+[File read failed]
+
+Esc / Enter back
+  LASTLIGHT OS / OFFLINE LIBRARY
+  ------------------------------------------------------------
+
+ 1  README.TXT
+ 2  EMPTY.TXT
+>3  BAD.TXT
+ 4  LOOP.TXT
+ 5  FILE0.TXT
+ 6  FILE1.TXT
+ 7  FILE2.TXT
+ 8  FILE3.TXT
+ 9  FILE4.TXT
+Up/Down select | Enter/1-9 read
+N/Right next | / search | Esc exit
+  LASTLIGHT OS / LOOP.TXT    Page 1
+  ------------------------------------------------------------
+
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+[File read failed]
+
+Esc / Enter back
+  LASTLIGHT OS / OFFLINE LIBRARY
+  ------------------------------------------------------------
+
+ 1  README.TXT
+ 2  EMPTY.TXT
+ 3  BAD.TXT
+>4  LOOP.TXT
+ 5  FILE0.TXT
+ 6  FILE1.TXT
+ 7  FILE2.TXT
+ 8  FILE3.TXT
+ 9  FILE4.TXT
+Up/Down select | Enter/1-9 read
+N/Right next | / search | Esc exit
+
+Filename contains (blank for all)
+> EaD
+  LASTLIGHT OS / OFFLINE LIBRARY
+  ------------------------------------------------------------
+
+  Filter: EaD
+
+>1  README.TXT
+Up/Down select | Enter/1-9 read
+/ search | Esc exit
+  LASTLIGHT OS / README.TXT    Page 1
+  ------------------------------------------------------------
+
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+Space/N/Right next | Esc results
+  LASTLIGHT OS / README.TXT    Page 2
+  ------------------------------------------------------------
+
+start .XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+CROSSED CLUSTER
+
+[End of file]
+P/Left prev | R first | Esc/Enter results
+  LASTLIGHT OS / OFFLINE LIBRARY
+  ------------------------------------------------------------
+
+  Filter: EaD
+
+>1  README.TXT
+Up/Down select | Enter/1-9 read
+/ search | Esc exit
+  LASTLIGHT OS / README.TXT    Page 1
+  ------------------------------------------------------------
+
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+LINE
+Space/N/Right next | Esc results
+  LASTLIGHT OS / OFFLINE LIBRARY
+  ------------------------------------------------------------
+
+  Filter: EaD
+
+>1  README.TXT
+Up/Down select | Enter/1-9 read
+/ search | Esc exit
+  LASTLIGHT OS / CONSOLE
+  ------------------------------------------------------------
+
+ll:/> status
+Board profile: unidentified
+CPU: RV32I | Configured clock: 27000000 Hz
+Memory: 48 KiB ROM | 16 KiB RAM
+SD: FAT32 mounted
+PASS SDHC/FAT32 scenario good (31 commands, 21 sector requests)
+- tb/monitor_sd_tb.sv:756: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 754ms; walltime 6.776 s; speed 111.322 ms/s
+- Verilator: cpu 6.775 s on 1 threads; allocated 5 MB
